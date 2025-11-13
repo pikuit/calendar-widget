@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendar Widget</title>
+  <link rel="stylesheet" href="calendar.css">
+</head>
+<body>
+  <h2>Select Dates</h2>
+  <form>
+    <label for="startDate">Start Date:</label>
+    <div class="calendar-container">
+      <input type="text" id="startDate" readonly>
+      <img src="images/calendar-icon.png" class="calendar-icon" data-target="startDate" alt="Calendar">
+    </div>
+
+    <br><br>
+
+    <label for="endDate">End Date:</label>
+    <div class="calendar-container">
+      <input type="text" id="endDate" readonly>
+      <img src="images/calendar-icon.png" class="calendar-icon" data-target="endDate" alt="Calendar">
+    </div>
+  </form>
+
+  <!--div id="calendar" class="calendar-widget" hidden>
+    <div class="calendar-header">
+      <span class="prev-year">«</span>
+      <span class="prev-month">‹</span>
+      <span id="monthYear"></span>
+      <span class="next-month">›</span>
+      <span class="next-year">»</span>
+    </div>
+    <div class="calendar-days">
+      <div>S</div><div>M</div><div>T</div><div>W</div><div>T</div><div>F</div><div>S</div><div>S</div>
+    </div>
+    <div class="calendar-dates" id="calendarDates"></div>
+    <div class="calendar-footer">
+      <button type="button" id="todayBtn">Today</button>
+      <button type="button" id="clearBtn">Clear</button>
+      <button type="button" id="closeBtn">Close</button>
+    </div>
+  </div-->
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="calendar.js"></script>
+</body>
+</html>
